@@ -1,4 +1,72 @@
 {
   "day": 29,
-  "entries": {}
+  "entries": {
+    "RQyAzRJJyRARaYB": {
+      "name": "Seeker265",
+      "skin": 0,
+      "char": 3,
+      "area": 1,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 1,
+      "bwep": 0,
+      "extraweps": [],
+      "win": false,
+      "kills": 23,
+      "crown": 1,
+      "version": 3003,
+      "uid": "RQyAzRJJyRARaYB",
+      "runId": 1944119942
+    },
+    "Du85j4PgMeY75F3": {
+      "name": "Jesse",
+      "skin": 0,
+      "char": 2,
+      "area": 6,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 119,
+      "extraweps": [],
+      "win": false,
+      "kills": 286,
+      "ultra": 0,
+      "skills": [
+        14,
+        27,
+        12,
+        7,
+        22,
+        16,
+        23
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "Du85j4PgMeY75F3",
+      "runId": 1944119942
+    },
+    "sXccN6j55ve3mSi": {
+      "name": "Argonyas",
+      "skin": 0,
+      "char": 1,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 66,
+      "extraweps": [],
+      "win": false,
+      "kills": 114,
+      "ultra": 0,
+      "skills": [
+        14,
+        12,
+        7
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "sXccN6j55ve3mSi",
+      "runId": 1944119942
+    }
+  }
 }
