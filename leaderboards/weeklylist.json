@@ -208,11 +208,11 @@
       "area": 5,
       "subarea": 3,
       "loops": 0,
-      "wep": 50,
-      "bwep": 31,
+      "wep": 62,
+      "bwep": 15,
       "extraweps": [],
       "win": false,
-      "kills": 233,
+      "kills": 240,
       "ultra": 0,
       "skills": [
         3,
@@ -221,7 +221,7 @@
         8,
         1,
         27,
-        24
+        26
       ],
       "crown": 1,
       "version": 2616,
@@ -702,18 +702,18 @@
       "name": "salchipapa",
       "skin": 1,
       "char": 4,
-      "area": 2,
+      "area": 103,
       "subarea": 1,
       "loops": 0,
-      "wep": 69,
-      "bwep": 3,
+      "wep": 31,
+      "bwep": 17,
       "extraweps": [],
       "win": false,
-      "kills": 40,
+      "kills": 87,
       "ultra": 0,
       "skills": [
-        13,
-        12
+        9,
+        7
       ],
       "crown": 1,
       "version": 2616,
@@ -1592,6 +1592,77 @@
       "crown": 1,
       "version": 2616,
       "uid": "4D59gecn4omH04h",
+      "runId": 1321871674
+    },
+    "R1ETLsZ1T993a7s": {
+      "name": "Balalaks",
+      "skin": 1,
+      "char": 4,
+      "area": 5,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 19,
+      "bwep": 10,
+      "extraweps": [],
+      "win": false,
+      "kills": 73,
+      "ultra": 0,
+      "skills": [
+        13,
+        17,
+        14,
+        8
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "R1ETLsZ1T993a7s",
+      "runId": 1321871674
+    },
+    "7a0HtKxF5L92H6v": {
+      "name": "Grey",
+      "skin": 1,
+      "char": 4,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 17,
+      "bwep": 66,
+      "extraweps": [],
+      "win": false,
+      "kills": 85,
+      "ultra": 0,
+      "skills": [
+        17,
+        14,
+        28
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "7a0HtKxF5L92H6v",
+      "runId": 1321871674
+    },
+    "hVWS6944GICMG9O": {
+      "name": "Alazyguy14",
+      "skin": 1,
+      "char": 4,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 69,
+      "bwep": 3,
+      "extraweps": [],
+      "win": false,
+      "kills": 122,
+      "ultra": 0,
+      "skills": [
+        13,
+        9,
+        14,
+        8
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "hVWS6944GICMG9O",
       "runId": 1321871674
     }
   }
