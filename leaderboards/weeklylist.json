@@ -1,4 +1,705 @@
 {
   "seed": 1406139286,
-  "entries": {}
+  "entries": {
+    "M89y4T7f5wJ93Ct": {
+      "name": "Bocaaa",
+      "skin": 1,
+      "char": 2,
+      "area": 104,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 8,
+      "bwep": 30,
+      "extraweps": [],
+      "win": false,
+      "kills": 72,
+      "ultra": 0,
+      "skills": [
+        10,
+        23
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "M89y4T7f5wJ93Ct",
+      "runId": 1406139286
+    },
+    "csO21lBzh8fvgFe": {
+      "name": "ElGatoMarciano",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 20,
+      "bwep": 4,
+      "extraweps": [],
+      "win": false,
+      "kills": 72,
+      "ultra": 0,
+      "skills": [
+        28
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "csO21lBzh8fvgFe",
+      "runId": 1406139286
+    },
+    "ziQrzbRRArzQIBI": {
+      "name": "Reptilboid",
+      "skin": 1,
+      "char": 16,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 17,
+      "bwep": 20,
+      "extraweps": [
+        13
+      ],
+      "win": false,
+      "kills": 123,
+      "ultra": 0,
+      "skills": [
+        6,
+        14,
+        3
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "ziQrzbRRArzQIBI",
+      "runId": 1406139286
+    },
+    "bjJYrzzJzZBjqqQ": {
+      "name": "Seeker71",
+      "skin": 1,
+      "char": 16,
+      "area": 5,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 114,
+      "bwep": 13,
+      "extraweps": [
+        63
+      ],
+      "win": false,
+      "kills": 190,
+      "ultra": 0,
+      "skills": [
+        8,
+        27,
+        26,
+        17,
+        28
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "bjJYrzzJzZBjqqQ",
+      "runId": 1406139286
+    },
+    "aQzRjirYJaAqzIz": {
+      "name": "dinjones",
+      "skin": 1,
+      "char": 16,
+      "area": 103,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 112,
+      "bwep": 17,
+      "extraweps": [
+        64
+      ],
+      "win": false,
+      "kills": 124,
+      "ultra": 0,
+      "skills": [
+        8,
+        12,
+        3,
+        17
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "aQzRjirYJaAqzIz",
+      "runId": 1406139286
+    },
+    "3797u7K9HPBR4nI": {
+      "name": "Who'",
+      "skin": 1,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 16,
+      "bwep": 8,
+      "extraweps": [],
+      "win": false,
+      "kills": 49,
+      "ultra": 0,
+      "skills": [
+        19
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "3797u7K9HPBR4nI",
+      "runId": 1406139286
+    },
+    "PQ0wp7sS5g4B4MZ": {
+      "name": "jjjjj",
+      "skin": 1,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 5,
+      "bwep": 20,
+      "extraweps": [],
+      "win": false,
+      "kills": 52,
+      "ultra": 0,
+      "skills": [
+        17
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "PQ0wp7sS5g4B4MZ",
+      "runId": 1406139286
+    },
+    "sK79g805285oE1w": {
+      "name": "LUISILLO",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 8,
+      "bwep": 88,
+      "extraweps": [],
+      "win": false,
+      "kills": 73,
+      "ultra": 0,
+      "skills": [
+        10
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "sK79g805285oE1w",
+      "runId": 1406139286
+    },
+    "505ofRV20hrm45W": {
+      "name": "Santipro67.com",
+      "skin": 1,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 3,
+      "bwep": 8,
+      "extraweps": [],
+      "win": false,
+      "kills": 60,
+      "ultra": 0,
+      "skills": [
+        19
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "505ofRV20hrm45W",
+      "runId": 1406139286
+    },
+    "1jso31Rfi3Kj1B4": {
+      "name": "snake",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 6,
+      "bwep": 75,
+      "extraweps": [],
+      "win": false,
+      "kills": 66,
+      "ultra": 0,
+      "skills": [
+        28
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "1jso31Rfi3Kj1B4",
+      "runId": 1406139286
+    },
+    "7i259HBZxPfEmNb": {
+      "name": "Seeker52",
+      "skin": 1,
+      "char": 2,
+      "area": 5,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 26,
+      "bwep": 62,
+      "extraweps": [],
+      "win": false,
+      "kills": 205,
+      "ultra": 0,
+      "skills": [
+        10,
+        9,
+        27
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "7i259HBZxPfEmNb",
+      "runId": 1406139286
+    },
+    "AbaJYBzrJaYJzRI": {
+      "name": "Alazyguy14",
+      "skin": 1,
+      "char": 16,
+      "area": 7,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 88,
+      "bwep": 66,
+      "extraweps": [
+        25
+      ],
+      "win": false,
+      "kills": 287,
+      "ultra": 0,
+      "skills": [
+        8,
+        27,
+        3,
+        22,
+        28,
+        13,
+        1
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "AbaJYBzrJaYJzRI",
+      "runId": 1406139286
+    },
+    "LW8t178srkUdfsK": {
+      "name": "Deinywrbe",
+      "skin": 1,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 27,
+      "bwep": 20,
+      "extraweps": [],
+      "win": false,
+      "kills": 49,
+      "ultra": 0,
+      "skills": [
+        19
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "LW8t178srkUdfsK",
+      "runId": 1406139286
+    },
+    "C9IXlsB0dRdk9JQ": {
+      "name": "kendrith",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 27,
+      "bwep": 57,
+      "extraweps": [],
+      "win": false,
+      "kills": 65,
+      "ultra": 0,
+      "skills": [
+        28
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "C9IXlsB0dRdk9JQ",
+      "runId": 1406139286
+    },
+    "5JZaNE8KI95xWHt": {
+      "name": "Jchikito",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 8,
+      "bwep": 71,
+      "extraweps": [],
+      "win": false,
+      "kills": 112,
+      "ultra": 0,
+      "skills": [
+        19
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "5JZaNE8KI95xWHt",
+      "runId": 1406139286
+    },
+    "6Cjr16N8JEaPbe3": {
+      "name": "pollitoconpapa",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 23,
+      "extraweps": [],
+      "win": false,
+      "kills": 112,
+      "ultra": 0,
+      "skills": [
+        10,
+        9
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "6Cjr16N8JEaPbe3",
+      "runId": 1406139286
+    },
+    "iSW1g25J593JBRX": {
+      "name": "tsiger",
+      "skin": 1,
+      "char": 2,
+      "area": 6,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 49,
+      "bwep": 13,
+      "extraweps": [],
+      "win": false,
+      "kills": 289,
+      "ultra": 0,
+      "skills": [
+        17,
+        23,
+        27,
+        10,
+        1
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "iSW1g25J593JBRX",
+      "runId": 1406139286
+    },
+    "7m3vzm8x7Fu3K1Y": {
+      "name": "Seeker9030",
+      "skin": 1,
+      "char": 2,
+      "area": 103,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 112,
+      "bwep": 114,
+      "extraweps": [],
+      "win": false,
+      "kills": 97,
+      "ultra": 0,
+      "skills": [
+        28
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "7m3vzm8x7Fu3K1Y",
+      "runId": 1406139286
+    },
+    "kgF11ATx8DfJ955": {
+      "name": "(AQUILES)",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 13,
+      "bwep": -1,
+      "extraweps": [],
+      "win": false,
+      "kills": 94,
+      "ultra": 0,
+      "skills": [
+        28,
+        9
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "kgF11ATx8DfJ955",
+      "runId": 1406139286
+    },
+    "VcFYV3VTWrf74Y2": {
+      "name": "Seekerhdhfhf",
+      "skin": 1,
+      "char": 2,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 13,
+      "bwep": -1,
+      "extraweps": [],
+      "win": false,
+      "kills": 72,
+      "ultra": 0,
+      "skills": [
+        17,
+        23
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "VcFYV3VTWrf74Y2",
+      "runId": 1406139286
+    },
+    "3u0z9VUC0Y7VSyO": {
+      "name": "Deilós",
+      "skin": 1,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 19,
+      "bwep": -1,
+      "extraweps": [],
+      "win": false,
+      "kills": 45,
+      "ultra": 0,
+      "skills": [
+        17
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "3u0z9VUC0Y7VSyO",
+      "runId": 1406139286
+    },
+    "ETZ456dtB7xmn27": {
+      "name": "Seeker7",
+      "skin": 1,
+      "char": 2,
+      "area": 6,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 76,
+      "bwep": 34,
+      "extraweps": [],
+      "win": false,
+      "kills": 133,
+      "ultra": 0,
+      "skills": [
+        28,
+        9
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "ETZ456dtB7xmn27",
+      "runId": 1406139286
+    },
+    "z5Tdh8M0xh6L758": {
+      "name": "Tixon",
+      "skin": 1,
+      "char": 2,
+      "area": 6,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 21,
+      "bwep": 66,
+      "extraweps": [],
+      "win": false,
+      "kills": 133,
+      "ultra": 0,
+      "skills": [
+        28,
+        3,
+        9
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "z5Tdh8M0xh6L758",
+      "runId": 1406139286
+    },
+    "yyaQZZAyiBRZBir": {
+      "name": "Bigoctus",
+      "skin": 1,
+      "char": 16,
+      "area": 4,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 9,
+      "extraweps": [
+        64
+      ],
+      "win": false,
+      "kills": 172,
+      "ultra": 0,
+      "skills": [
+        12,
+        14,
+        3,
+        17
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "yyaQZZAyiBRZBir",
+      "runId": 1406139286
+    },
+    "1C7YTSw23P20i7C": {
+      "name": "aleoeoo",
+      "skin": 1,
+      "char": 2,
+      "area": 102,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 21,
+      "extraweps": [],
+      "win": false,
+      "kills": 65,
+      "ultra": 0,
+      "skills": [
+        10
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "1C7YTSw23P20i7C",
+      "runId": 1406139286
+    },
+    "ARYIIQJIqqZzQiQ": {
+      "name": "Лапатепа",
+      "skin": 1,
+      "char": 16,
+      "area": 4,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 124,
+      "bwep": 23,
+      "extraweps": [
+        64
+      ],
+      "win": false,
+      "kills": 161,
+      "ultra": 0,
+      "skills": [
+        8,
+        27,
+        21,
+        17
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "ARYIIQJIqqZzQiQ",
+      "runId": 1406139286
+    },
+    "S6tzFa3AHW6GoYK": {
+      "name": "Qozz",
+      "skin": 1,
+      "char": 2,
+      "area": 5,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 117,
+      "bwep": 20,
+      "extraweps": [],
+      "win": false,
+      "kills": 205,
+      "ultra": 0,
+      "skills": [
+        19,
+        23,
+        22,
+        25,
+        6
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "S6tzFa3AHW6GoYK",
+      "runId": 1406139286
+    },
+    "IaQIqyZiARbQIzQ": {
+      "name": "Gost1k",
+      "skin": 1,
+      "char": 16,
+      "area": 1,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 35,
+      "extraweps": [
+        63,
+        118,
+        119,
+        22
+      ],
+      "win": false,
+      "kills": 480,
+      "ultra": 1,
+      "skills": [
+        6,
+        27,
+        3,
+        17,
+        22,
+        13,
+        1,
+        23
+      ],
+      "crown": 5,
+      "version": 3003,
+      "uid": "IaQIqyZiARbQIzQ",
+      "runId": 1406139286
+    },
+    "L5aaU9q9YWU51G5": {
+      "name": "Ki!!08",
+      "skin": 1,
+      "char": 2,
+      "area": 105,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 20,
+      "bwep": 26,
+      "extraweps": [],
+      "win": false,
+      "kills": 225,
+      "ultra": 0,
+      "skills": [
+        28,
+        27,
+        10,
+        3
+      ],
+      "crown": 5,
+      "version": 2616,
+      "uid": "L5aaU9q9YWU51G5",
+      "runId": 1406139286
+    },
+    "yIAZIBJrIYiJZRa": {
+      "name": "AndrPon",
+      "skin": 1,
+      "char": 16,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 16,
+      "bwep": 64,
+      "extraweps": [
+        3
+      ],
+      "win": false,
+      "kills": 134,
+      "ultra": 0,
+      "skills": [
+        8,
+        23,
+        3,
+        17
+      ],
+      "crown": 5,
+      "version": 3003,
+      "uid": "yIAZIBJrIYiJZRa",
+      "runId": 1406139286
+    }
+  }
 }
