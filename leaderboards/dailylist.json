@@ -1,4 +1,138 @@
 {
   "day": 18,
-  "entries": {}
+  "entries": {
+    "261676Y76B1nPrH": {
+      "name": "Речистов",
+      "skin": 1,
+      "char": 6,
+      "area": 1,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 7,
+      "bwep": 39,
+      "extraweps": [],
+      "win": false,
+      "kills": 23,
+      "crown": 1,
+      "version": 2616,
+      "uid": "261676Y76B1nPrH",
+      "runId": 1007848252
+    },
+    "IAAiJryJrqYyIQb": {
+      "name": "Qozz",
+      "skin": 0,
+      "char": 16,
+      "area": 5,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 28,
+      "bwep": 10,
+      "extraweps": [
+        88
+      ],
+      "win": false,
+      "kills": 225,
+      "ultra": 0,
+      "skills": [
+        1,
+        3,
+        23,
+        22,
+        6,
+        9
+      ],
+      "crown": 1,
+      "version": 3004,
+      "uid": "IAAiJryJrqYyIQb",
+      "runId": 1007848252
+    },
+    "C37Hh3un3au012D": {
+      "name": "CyberNinja",
+      "skin": 0,
+      "char": 5,
+      "area": 1,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 7,
+      "bwep": 1,
+      "extraweps": [],
+      "win": false,
+      "kills": 7,
+      "crown": 1,
+      "version": 2616,
+      "uid": "C37Hh3un3au012D",
+      "runId": 1007848252
+    },
+    "aIkN76fgSruMvqN": {
+      "name": "courier6",
+      "skin": 0,
+      "char": 4,
+      "area": 1,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 1,
+      "bwep": 7,
+      "extraweps": [],
+      "win": false,
+      "kills": 41,
+      "ultra": 0,
+      "skills": [
+        14
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "aIkN76fgSruMvqN",
+      "runId": 1007848252
+    },
+    "l1U0W9a0z7n9pEQ": {
+      "name": "шаверма",
+      "skin": 1,
+      "char": 4,
+      "area": 1,
+      "subarea": 1,
+      "loops": 1,
+      "wep": 29,
+      "bwep": 106,
+      "extraweps": [],
+      "win": false,
+      "kills": 461,
+      "ultra": 1,
+      "skills": [
+        14,
+        27,
+        8,
+        19,
+        10,
+        13
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "l1U0W9a0z7n9pEQ",
+      "runId": 1007848252
+    },
+    "uQ168P02nx6P5V9": {
+      "name": "ozking",
+      "skin": 1,
+      "char": 3,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 23,
+      "bwep": 7,
+      "extraweps": [],
+      "win": false,
+      "kills": 126,
+      "ultra": 0,
+      "skills": [
+        8,
+        13,
+        26,
+        1
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "uQ168P02nx6P5V9",
+      "runId": 1007848252
+    }
+  }
 }
