@@ -810,18 +810,16 @@
       "area": 5,
       "subarea": 2,
       "loops": 0,
-      "wep": 7,
+      "wep": 124,
       "bwep": 90,
       "extraweps": [],
       "win": false,
-      "kills": 226,
+      "kills": 230,
       "ultra": 0,
       "skills": [
-        27,
+        8,
         1,
-        9,
-        19,
-        6
+        24
       ],
       "crown": 1,
       "version": 2616,
@@ -2872,6 +2870,50 @@
       "crown": 1,
       "version": 2616,
       "uid": "b8yPdOod36N82u4",
+      "runId": 511769931
+    },
+    "16mr10oV996Vp1e": {
+      "name": "webiwabo",
+      "skin": 0,
+      "char": 11,
+      "area": 103,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 27,
+      "bwep": 90,
+      "extraweps": [],
+      "win": false,
+      "kills": 119,
+      "ultra": 0,
+      "skills": [
+        27,
+        28,
+        1
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "16mr10oV996Vp1e",
+      "runId": 511769931
+    },
+    "vQP7RpQ8vyscafH": {
+      "name": "LEO",
+      "skin": 0,
+      "char": 11,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 90,
+      "extraweps": [],
+      "win": false,
+      "kills": 112,
+      "ultra": 0,
+      "skills": [
+        8
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "vQP7RpQ8vyscafH",
       "runId": 511769931
     }
   }
