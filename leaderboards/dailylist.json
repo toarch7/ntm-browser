@@ -1,4 +1,112 @@
 {
   "day": 20,
-  "entries": {}
+  "entries": {
+    "dSm0Qq5z1AppFgD": {
+      "name": "Jxseph",
+      "skin": 1,
+      "char": 3,
+      "area": 1,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 5,
+      "bwep": 4,
+      "extraweps": [],
+      "win": false,
+      "kills": 25,
+      "ultra": 0,
+      "skills": [],
+      "crown": 1,
+      "version": 2616,
+      "uid": "dSm0Qq5z1AppFgD",
+      "runId": 713712321
+    },
+    "D1ao9B73j3J8dx7": {
+      "name": "Seeker9",
+      "skin": 0,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 1,
+      "bwep": 6,
+      "extraweps": [],
+      "win": false,
+      "kills": 45,
+      "ultra": 0,
+      "skills": [
+        19
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "D1ao9B73j3J8dx7",
+      "runId": 713712321
+    },
+    "bjJYrzzJzZBjqqQ": {
+      "name": "Seeker71",
+      "skin": 0,
+      "char": 2,
+      "area": 7,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 38,
+      "bwep": 14,
+      "extraweps": [],
+      "win": false,
+      "kills": 202,
+      "ultra": 0,
+      "skills": [
+        21,
+        17,
+        7,
+        19
+      ],
+      "crown": 1,
+      "version": 3004,
+      "uid": "bjJYrzzJzZBjqqQ",
+      "runId": 713712321
+    },
+    "QyJrZIIiRIjRiyI": {
+      "name": "Seeker903",
+      "skin": 0,
+      "char": 6,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 116,
+      "bwep": 88,
+      "extraweps": [],
+      "win": false,
+      "kills": 121,
+      "ultra": 0,
+      "skills": [
+        2,
+        26
+      ],
+      "crown": 5,
+      "version": 3004,
+      "uid": "QyJrZIIiRIjRiyI",
+      "runId": 713712321
+    },
+    "4j0WKDAzf6Q8or4": {
+      "name": "ferritopro67",
+      "skin": 0,
+      "char": 2,
+      "area": 1,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 6,
+      "bwep": 5,
+      "extraweps": [],
+      "win": false,
+      "kills": 27,
+      "ultra": 0,
+      "skills": [
+        24
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "4j0WKDAzf6Q8or4",
+      "runId": 713712321
+    }
+  }
 }
