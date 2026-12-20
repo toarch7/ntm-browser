@@ -3288,18 +3288,20 @@
       "name": "elcreativoxd",
       "skin": 0,
       "char": 11,
-      "area": 103,
-      "subarea": 1,
+      "area": 3,
+      "subarea": 3,
       "loops": 0,
-      "wep": 90,
-      "bwep": 27,
+      "wep": 5,
+      "bwep": 90,
       "extraweps": [],
       "win": false,
-      "kills": 109,
+      "kills": 138,
       "ultra": 0,
       "skills": [
+        27,
         3,
-        1
+        1,
+        12
       ],
       "crown": 1,
       "version": 2616,
@@ -3330,6 +3332,73 @@
       "crown": 1,
       "version": 2616,
       "uid": "l565NP61pv9x08J",
+      "runId": 511769931
+    },
+    "1JrlLlHeLyyF2pg": {
+      "name": "XR0416",
+      "skin": 0,
+      "char": 11,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 90,
+      "bwep": 5,
+      "extraweps": [],
+      "win": false,
+      "kills": 77,
+      "ultra": 0,
+      "skills": [
+        3
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "1JrlLlHeLyyF2pg",
+      "runId": 511769931
+    },
+    "bfh32i1xC1LT5dn": {
+      "name": "Enio",
+      "skin": 0,
+      "char": 11,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 27,
+      "bwep": 90,
+      "extraweps": [],
+      "win": false,
+      "kills": 78,
+      "ultra": 0,
+      "skills": [
+        3
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "bfh32i1xC1LT5dn",
+      "runId": 511769931
+    },
+    "BwLtwwcS6DrUHtf": {
+      "name": "fenrirroki",
+      "skin": 0,
+      "char": 11,
+      "area": 7,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 80,
+      "bwep": 90,
+      "extraweps": [],
+      "win": false,
+      "kills": 217,
+      "ultra": 0,
+      "skills": [
+        8,
+        28,
+        1,
+        27,
+        6
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "BwLtwwcS6DrUHtf",
       "runId": 511769931
     }
   }
