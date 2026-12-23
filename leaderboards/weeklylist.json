@@ -463,17 +463,17 @@
       "area": 4,
       "subarea": 1,
       "loops": 0,
-      "wep": 13,
+      "wep": 3,
       "bwep": 10,
       "extraweps": [],
       "win": false,
-      "kills": 162,
+      "kills": 179,
       "ultra": 0,
       "skills": [
         9,
         8,
-        17,
-        7
+        27,
+        22
       ],
       "crown": 1,
       "version": 2616,
@@ -1265,6 +1265,52 @@
       "crown": 1,
       "version": 3004,
       "uid": "BIqRyAqJjqriIJJ",
+      "runId": 534391788
+    },
+    "8j826zhM8u7xzuU": {
+      "name": "elcreativoxd",
+      "skin": 0,
+      "char": 8,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 75,
+      "extraweps": [],
+      "win": false,
+      "kills": 150,
+      "ultra": 0,
+      "skills": [
+        9,
+        8,
+        27
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "8j826zhM8u7xzuU",
+      "runId": 534391788
+    },
+    "r8O7xovcd95FIW7": {
+      "name": "Luk",
+      "skin": 0,
+      "char": 8,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 69,
+      "bwep": 63,
+      "extraweps": [],
+      "win": false,
+      "kills": 149,
+      "ultra": 0,
+      "skills": [
+        9,
+        13,
+        22
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "r8O7xovcd95FIW7",
       "runId": 534391788
     }
   }
