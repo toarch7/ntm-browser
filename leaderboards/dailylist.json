@@ -1,4 +1,49 @@
 {
   "day": 23,
-  "entries": {}
+  "entries": {
+    "h3di6J97Bt0n6jU": {
+      "name": "pipi",
+      "skin": 0,
+      "char": 11,
+      "area": 3,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 7,
+      "bwep": 17,
+      "extraweps": [],
+      "win": false,
+      "kills": 99,
+      "ultra": 0,
+      "skills": [
+        28,
+        4
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "h3di6J97Bt0n6jU",
+      "runId": 1685889520
+    },
+    "czmNtQ511HQfEU9": {
+      "name": "invictus",
+      "skin": 0,
+      "char": 8,
+      "area": 3,
+      "subarea": 2,
+      "loops": 0,
+      "wep": 69,
+      "bwep": 21,
+      "extraweps": [],
+      "win": false,
+      "kills": 126,
+      "ultra": 0,
+      "skills": [
+        28,
+        8
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "czmNtQ511HQfEU9",
+      "runId": 1685889520
+    }
+  }
 }
