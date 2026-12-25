@@ -2226,6 +2226,54 @@
       "version": 2616,
       "uid": "01e4u8I3T3yru2L",
       "runId": 534391788
+    },
+    "6jg3Cl05pk8s25n": {
+      "name": "BiggestCat",
+      "skin": 0,
+      "char": 8,
+      "area": 4,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 58,
+      "bwep": 13,
+      "extraweps": [],
+      "win": false,
+      "kills": 187,
+      "ultra": 0,
+      "skills": [
+        8,
+        27,
+        16,
+        7
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "6jg3Cl05pk8s25n",
+      "runId": 534391788
+    },
+    "AYQjyQZRYJIzRAq": {
+      "name": "Seeker470",
+      "skin": 1,
+      "char": 8,
+      "area": 4,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 13,
+      "bwep": 30,
+      "extraweps": [],
+      "win": false,
+      "kills": 141,
+      "ultra": 0,
+      "skills": [
+        3,
+        9,
+        28,
+        23
+      ],
+      "crown": 1,
+      "version": 3004,
+      "uid": "AYQjyQZRYJIzRAq",
+      "runId": 534391788
     }
   }
 }
