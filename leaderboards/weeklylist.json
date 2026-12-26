@@ -343,21 +343,20 @@
       "skin": 1,
       "char": 8,
       "area": 7,
-      "subarea": 1,
+      "subarea": 3,
       "loops": 0,
       "wep": 76,
-      "bwep": 11,
+      "bwep": 68,
       "extraweps": [],
       "win": false,
-      "kills": 319,
+      "kills": 333,
       "ultra": 0,
       "skills": [
-        25,
         2,
-        23,
-        19,
+        10,
         1,
-        8
+        19,
+        17
       ],
       "crown": 1,
       "version": 3004,
@@ -2369,6 +2368,28 @@
       "crown": 1,
       "version": 2616,
       "uid": "5yY70Y1R1TOS9zx",
+      "runId": 534391788
+    },
+    "p666WTKzorM6n1F": {
+      "name": ">LEO<",
+      "skin": 0,
+      "char": 8,
+      "area": 5,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 2,
+      "bwep": 13,
+      "extraweps": [],
+      "win": false,
+      "kills": 72,
+      "ultra": 0,
+      "skills": [
+        8,
+        27
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "p666WTKzorM6n1F",
       "runId": 534391788
     }
   }
