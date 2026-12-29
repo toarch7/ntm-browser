@@ -1,4 +1,47 @@
 {
   "day": 29,
-  "entries": {}
+  "entries": {
+    "9k41388AV3162O1": {
+      "name": "Juancho",
+      "skin": 0,
+      "char": 1,
+      "area": 1,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 3,
+      "bwep": 21,
+      "extraweps": [],
+      "win": false,
+      "kills": 31,
+      "ultra": 0,
+      "skills": [
+        24
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "9k41388AV3162O1",
+      "runId": 1831449731
+    },
+    "jZYF9T31d704G6N": {
+      "name": "kirito",
+      "skin": 0,
+      "char": 2,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 14,
+      "bwep": 21,
+      "extraweps": [],
+      "win": false,
+      "kills": 75,
+      "ultra": 0,
+      "skills": [
+        8
+      ],
+      "crown": 1,
+      "version": 2616,
+      "uid": "jZYF9T31d704G6N",
+      "runId": 1831449731
+    }
+  }
 }
