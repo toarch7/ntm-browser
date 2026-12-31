@@ -991,13 +991,16 @@
       "area": 3,
       "subarea": 1,
       "loops": 0,
-      "wep": 88,
-      "bwep": 117,
+      "wep": 69,
+      "bwep": 8,
       "extraweps": [],
       "win": false,
-      "kills": 80,
+      "kills": 84,
       "ultra": 0,
-      "skills": [],
+      "skills": [
+        3,
+        6
+      ],
       "crown": 3,
       "version": 2616,
       "uid": "qXGP5dneh05DjJX",
@@ -1008,13 +1011,17 @@
       "skin": 1,
       "char": 11,
       "area": 3,
-      "subarea": 1,
+      "subarea": 3,
       "loops": 0,
-      "wep": 8,
-      "bwep": 69,
+      "wep": 69,
+      "bwep": 31,
       "extraweps": [],
       "win": false,
-      "kills": 83,
+      "kills": 130,
+      "ultra": 0,
+      "skills": [
+        24
+      ],
       "crown": 3,
       "version": 2616,
       "uid": "5yY70Y1R1TOS9zx",
@@ -1496,6 +1503,27 @@
       "crown": 3,
       "version": 2616,
       "uid": "p666WTKzorM6n1F",
+      "runId": 506685358
+    },
+    "B74n1Tm6qTitq0o": {
+      "name": "hardcore",
+      "skin": 1,
+      "char": 11,
+      "area": 3,
+      "subarea": 3,
+      "loops": 0,
+      "wep": 8,
+      "bwep": 69,
+      "extraweps": [],
+      "win": false,
+      "kills": 136,
+      "ultra": 0,
+      "skills": [
+        16
+      ],
+      "crown": 3,
+      "version": 2616,
+      "uid": "B74n1Tm6qTitq0o",
       "runId": 506685358
     }
   }
