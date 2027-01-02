@@ -134,19 +134,23 @@
       "name": "hoi_itz_tEMMIE",
       "skin": 1,
       "char": 11,
-      "area": 3,
+      "area": 1,
       "subarea": 2,
-      "loops": 0,
-      "wep": 8,
-      "bwep": 20,
+      "loops": 1,
+      "wep": 110,
+      "bwep": 23,
       "extraweps": [],
       "win": false,
-      "kills": 121,
-      "ultra": 0,
+      "kills": 463,
+      "ultra": 2,
       "skills": [
-        24,
         3,
-        1
+        1,
+        24,
+        8,
+        27,
+        9,
+        4
       ],
       "crown": 3,
       "version": 2616,
@@ -317,17 +321,17 @@
       "skin": 1,
       "char": 11,
       "area": 3,
-      "subarea": 1,
+      "subarea": 3,
       "loops": 0,
-      "wep": 88,
-      "bwep": 71,
+      "wep": 66,
+      "bwep": 62,
       "extraweps": [],
       "win": false,
-      "kills": 86,
+      "kills": 139,
       "ultra": 0,
       "skills": [
-        28,
-        1
+        1,
+        21
       ],
       "crown": 3,
       "version": 2616,
@@ -2261,6 +2265,27 @@
       "crown": 3,
       "version": 3004,
       "uid": "aQzRjirYJaAqzIz",
+      "runId": 506685358
+    },
+    "1aM5F0om15Ie67p": {
+      "name": "Hola",
+      "skin": 1,
+      "char": 11,
+      "area": 2,
+      "subarea": 1,
+      "loops": 0,
+      "wep": 71,
+      "bwep": 8,
+      "extraweps": [],
+      "win": false,
+      "kills": 77,
+      "ultra": 0,
+      "skills": [
+        3
+      ],
+      "crown": 3,
+      "version": 2616,
+      "uid": "1aM5F0om15Ie67p",
       "runId": 506685358
     }
   }
